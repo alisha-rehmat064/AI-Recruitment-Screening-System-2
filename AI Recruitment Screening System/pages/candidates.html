@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Candidates - AI Recruitment</title>
+  <link rel="stylesheet" href="../cssFile/globalStyles.css">
+</head>
+<body>
+
+  <div id="navbar-container"></div>
+
+  <main class="page">
+    <div class="page-header">
+      <h1>Candidate Pool</h1>
+      <p>View and manage all candidates processed by the AI system.</p>
+    </div>
+
+    <!-- Table fulfilling inline css constraint (min/max width on table and th) -->
+    <div class="table-container">
+      <table class="candidates-table">
+        <thead>
+          <tr>
+            <th class="col-id">ID</th>
+            <th class="col-name">Candidate Name</th>
+            <th class="col-pos">Position Applied</th>
+            <th class="col-score">AI Score</th>
+            <th class="col-status">Status</th>
+            <th class="col-actions">Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#1042</td>
+            <td>
+              <div class="flex-center-gap">
+                <img src="../sources/avatar.jpg" alt="Avatar" class="avatar-img">
+                Alice Johnson
+              </div>
+            </td>
+            <td>Senior Frontend Developer</td>
+            <td><strong>98%</strong></td>
+            <td><span class="status-badge status-active">Shortlisted</span></td>
+            <td><button class="sm-button border-button">View Profile</button></td>
+          </tr>
+          <tr>
+            <td>#1043</td>
+            <td>
+              <div class="flex-center-gap">
+                <img src="../sources/avatar.jpg" alt="Avatar" class="avatar-img">
+                Bob Smith
+              </div>
+            </td>
+            <td>Data Scientist</td>
+            <td><strong>85%</strong></td>
+            <td><span class="status-badge status-pending">In Review</span></td>
+            <td><button class="sm-button border-button">View Profile</button></td>
+          </tr>
+          <tr>
+            <td>#1044</td>
+            <td>
+              <div class="flex-center-gap">
+                <img src="../sources/avatar.jpg" alt="Avatar" class="avatar-img">
+                Charlie Davis
+              </div>
+            </td>
+            <td>Product Manager</td>
+            <td><strong>42%</strong></td>
+            <td><span class="status-badge status-rejected">Rejected</span></td>
+            <td><button class="sm-button border-button">View Profile</button></td>
+          </tr>
+          <tr>
+            <td>#1045</td>
+            <td>
+              <div class="flex-center-gap">
+                <img src="../sources/avatar.svg" alt="Avatar" class="avatar-img">
+                Diana Miller
+              </div>
+            </td>
+            <td>Backend Engineer</td>
+            <td><strong>91%</strong></td>
+            <td><span class="status-badge status-active">Shortlisted</span></td>
+            <td><button class="sm-button border-button">View Profile</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-bottom">
+      <p>&copy; 2026 AI Recruitment System.</p>
+    </div>
+  </footer>
+
+  <script src="../jsFile/jsFunctions.js"></script>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - AI Recruitment</title>
+  <link rel="stylesheet" href="../cssFile/globalStyles.css">
+</head>
+<body>
+
+  <div id="navbar-container"></div>
+
+  <main class="page">
+    <div class="page-header">
+      <h1>Admin Dashboard</h1>
+      <p>Manage your candidate database records below.</p>
+    </div>
+
+    <!-- 1-4. Cards for Candidate Management -->
+    <div class="dashboard-grid">
+      <div class="card">
+        <div class="card-icon">📂</div>
+        <h3>Total Candidates</h3>
+        <h2>1,245</h2>
+        <p>Active profiles in the database.</p>
+        <div class="card-actions">
+          <a href="candidates.html" class="sm-button">View All</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">⚡</div>
+        <h3>AI Shortlisted</h3>
+        <h2>342</h2>
+        <p>Candidates scoring above 85%.</p>
+        <div class="card-actions">
+          <button class="sm-button success-button">Review Matches</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">⏱️</div>
+        <h3>Pending Review</h3>
+        <h2>89</h2>
+        <p>Awaiting manual confirmation.</p>
+        <div class="card-actions">
+          <button class="sm-button border-button">Process Now</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">💼</div>
+        <h3>Active Jobs</h3>
+        <h2>14</h2>
+        <p>Positions currently hiring.</p>
+        <div class="card-actions">
+          <a href="jobs.html" class="sm-button border-button">Manage Jobs</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Actions Panel -->
+    <div class="quick-actions-panel">
+      <h3 class="mb-0 mr-5">Quick Actions:</h3>
+      <button class="sm-button">Schedule Interview</button>
+      <button class="sm-button border-button">Generate Report</button>
+      <button class="sm-button success-button">Invite Candidate</button>
+      <a href="jobs.html" class="sm-button">Post New Job</a>
+    </div>
+
+    <!-- Main Content Grid -->
+    <div class="dashboard-content-grid">
+      <!-- Left Column -->
+      <div class="dashboard-main">
+        <!-- Graphical view -->
+        <div class="chart-container mt-0">
+          <h2>Candidates Processed (Monthly)</h2>
+          <div class="bars-wrapper">
+            <div class="bar-item">
+              <div class="bar bar-40"></div>
+              <span class="bar-label">Jan</span>
+            </div>
+            <div class="bar-item">
+              <div class="bar bar-60"></div>
+              <span class="bar-label">Feb</span>
+            </div>
+            <div class="bar-item">
+              <div class="bar bar-30"></div>
+              <span class="bar-label">Mar</span>
+            </div>
+            <div class="bar-item">
+              <div class="bar bar-80"></div>
+              <span class="bar-label">Apr</span>
+            </div>
+            <div class="bar-item">
+              <div class="bar bar-50"></div>
+              <span class="bar-label">May</span>
+            </div>
+            <div class="bar-item">
+              <div class="bar bar-90"></div>
+              <span class="bar-label">Jun</span>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="mt-2 mb-1">Recent Applications</h3>
+        <div class="table-container">
+          <table class="candidates-table w-full">
+            <thead>
+              <tr>
+                <th class="col-name">Candidate Name</th>
+                <th class="col-pos">Position Applied</th>
+                <th class="col-score">AI Score</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="flex-center-gap">
+                    <img src="../sources/avatar.jpg" alt="Avatar" class="avatar-img">
+                    Alice Johnson
+                  </div>
+                </td>
+                <td>Senior Frontend Developer</td>
+                <td><strong>98%</strong></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="flex-center-gap">
+                    <img src="../sources/avatar.jpg" alt="Avatar" class="avatar-img">
+                    Bob Smith
+                  </div>
+                </td>
+                <td>Data Scientist</td>
+                <td><strong>85%</strong></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="flex-center-gap">
+                    <img src="../sources/avatar.svg" alt="Avatar" class="avatar-img">
+                    Diana Miller
+                  </div>
+                </td>
+                <td>Backend Engineer</td>
+                <td><strong>91%</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="dashboard-sidebar">
+        <div class="activity-feed">
+          <h3 class="mb-2">Recent Activity</h3>
+          
+          <div class="activity-item">
+            <div class="activity-icon">📄</div>
+            <div class="activity-content">
+              <p>AI parsed 45 new resumes for Senior Frontend Developer.</p>
+              <small>10 minutes ago</small>
+            </div>
+          </div>
+
+          <div class="activity-item">
+            <div class="activity-icon">✅</div>
+            <div class="activity-content">
+              <p>Diana Miller was automatically shortlisted (Score: 91%).</p>
+              <small>2 hours ago</small>
+            </div>
+          </div>
+
+          <div class="activity-item">
+            <div class="activity-icon">📅</div>
+            <div class="activity-content">
+              <p>Interview scheduled with Alice Johnson.</p>
+              <small>Yesterday, 3:00 PM</small>
+            </div>
+          </div>
+
+          <div class="activity-item">
+            <div class="activity-icon">📢</div>
+            <div class="activity-content">
+              <p>New Job Post "Marketing Director" went live.</p>
+              <small>Yesterday, 9:00 AM</small>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div>
+        <h2>AI Recruiter</h2>
+        <p>Revolutionizing the hiring process.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 AI Recruitment System.</p>
+    </div>
+  </footer>
+
+  <script src="../jsFile/jsFunctions.js"></script>
+</body>
+</html>
